@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+      <label>Username</label>
+      <input type="text" id="username">
+
+      <label>Password</label>
+      <input type="password" id="password">
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword">
+
+      <label>Email</label>
+      <input type="text" id="email">
+
+      <label>Mobile Number</label>
+      <input type="text" id="mobile">
+
+      <div class="buttons">
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+      </div>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
